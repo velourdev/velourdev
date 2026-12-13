@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://velour.sh">velour.sh</a> · <a href="https://beta.velour.sh">beta</a> · <a href="https://x.com/useVelour">@useVelour</a>
+  <a href="https://velour.sh">velour.sh</a> · <a href="https://x.com/useVelour">@useVelour</a>
 </p>
 
 ## Now
 
-- **Waitlist is open.** The first 100 wallets get free inference in the beta. Join at [velour.sh](https://velour.sh).
-- **Private beta** at [beta.velour.sh](https://beta.velour.sh): browse the catalogue and chat with any model.
+- **Coming soon.** The waitlist is open at [velour.sh](https://velour.sh).
+- The first 100 wallets get free inference at launch.
 - Sign-in is by wallet on Robinhood Chain. Signing is free and sends no transaction.
 
 ## Code
