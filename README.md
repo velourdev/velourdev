@@ -22,6 +22,7 @@
 ## Code
 
 - [velour](https://github.com/velourdev/velour): the marketplace, built on Cloudflare.
+- [mcp](https://github.com/velourdev/mcp): the MCP server. Give your agent every model on Velour.
 
 ## Contact
 
