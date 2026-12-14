@@ -23,6 +23,7 @@
 
 - [velour](https://github.com/velourdev/velour): the marketplace, built on Cloudflare.
 - [mcp](https://github.com/velourdev/mcp): the MCP server. Give your agent every model on Velour.
+- [@veloursh/mcp](https://www.npmjs.com/package/@veloursh/mcp): the same server on npm. Run it with `npx -y @veloursh/mcp`.
 
 ## Contact
 
