@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://velour.sh">velour.sh</a> · <a href="https://x.com/useVelour">@useVelour</a>
+  <a href="https://velour.sh">velour.sh</a> · <a href="https://docs.velour.sh">Docs</a> · <a href="https://x.com/useVelour">@useVelour</a>
 </p>
 
 ## Now
@@ -18,6 +18,10 @@
 - **Coming soon.** The waitlist is open at [velour.sh](https://velour.sh).
 - The first 100 wallets get free inference at launch.
 - Sign-in is by wallet on Robinhood Chain. Signing is free and sends no transaction.
+
+## Docs
+
+Read them at [docs.velour.sh](https://docs.velour.sh): the quickstart, access keys, the API reference and the MCP server setup.
 
 ## Code
 
