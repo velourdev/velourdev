@@ -15,8 +15,9 @@
 
 ## Now
 
-- **Coming soon.** The waitlist is open at [velour.sh](https://velour.sh).
-- The first 100 wallets get free inference at launch.
+- **Live** at [velour.sh](https://velour.sh). Chat as a guest, no sign-up.
+- Connect a wallet for the full catalogue and access keys. The first 100 wallets get $1 of free inference.
+- [The Stash](https://velour.sh/local): trending uncut open models to run on your own machine.
 - Sign-in is by wallet on Robinhood Chain. Signing is free and sends no transaction.
 
 ## Docs
